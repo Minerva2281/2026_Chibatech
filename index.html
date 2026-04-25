@@ -3,56 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>自己紹介 | Introduction</title>
-    <!-- 落ち着いた上品な明朝体を使用 -->
+    <title>最初の一枚｜価値と判断の記録</title>
+    <!-- Modern and clean typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <header class="header animate-section">
-            <h1>自己紹介</h1>
-            <p class="subtitle">Introduction</p>
+    <div class="dashboard-container">
+        <!-- Section 1: Catch -->
+        <header class="header">
+            <h1 class="catch-phrase">「この一枚は、<br class="sp-only">まだ売られていません」</h1>
+            <p class="catch-subtext">判断を急がないための記録</p>
         </header>
 
-        <section class="animate-section">
-            <h2>自己紹介</h2>
-            <div class="content">
-                <p>社会人として働きながら、AIやWeb3について学んでいます。</p>
-                <p>着物に関わる活動を行っており、使われずに眠っている着物を、どのように次につなげるかというテーマに取り組んでいます。</p>
-                <p>Discordでは落ち着いた対話を大切にしています。</p>
-            </div>
-        </section>
+        <main class="grid-layout">
+            <!-- Section 3: 価値の理由 (Most Important) -->
+            <section class="card card-emphasized section-value-reasons">
+                <h2 class="card-title">価値の理由</h2>
+                <ul class="value-list">
+                    <li>ジーンズの上に着られる</li>
+                    <li>アウターとして使える</li>
+                    <li>インテリアになる</li>
+                    <li>中央アジアの印象がある</li>
+                </ul>
+            </section>
 
-        <section class="animate-section">
-            <h2>自分にとってのAIとは何か</h2>
-            <div class="content">
-                <p>AIは単なる効率化の道具ではなく、考えを整理し、言葉になっていない気づきを形にするための補助者だと考えています。</p>
-                <p>自分一人では整理しきれない思考を、他者に伝わる形に整えてくれる存在です。</p>
-            </div>
-        </section>
+            <!-- Section 2: Basic Information -->
+            <section class="card section-basic-info">
+                <h2 class="card-title">基本情報</h2>
+                <dl class="info-list">
+                    <div class="info-item">
+                        <dt>種類</dt>
+                        <dd>紬（推定）</dd>
+                    </div>
+                    <div class="info-item">
+                        <dt>状態</dt>
+                        <dd>使用あり</dd>
+                    </div>
+                    <div class="info-item">
+                        <dt>特徴</dt>
+                        <dd>地模様あり</dd>
+                    </div>
+                </dl>
+            </section>
 
-        <section class="animate-section">
-            <h2>AIとどう向き合っていきたいか</h2>
-            <div class="content">
-                <p>AIに任せきるのではなく、自分の経験や問題意識を土台にしながら、一緒に考える相手として向き合いたいと考えています。</p>
-                <p>特に、文化や記憶のように数値化しにくいものについて、人の判断を残しつつ整理するために活用していきたいです。</p>
-            </div>
-        </section>
+            <!-- Section 4: 現在の状態 -->
+            <section class="card section-current-status">
+                <h2 class="card-title">現在の状態</h2>
+                <div class="status-display">
+                    <span class="status-badge">迷っている</span>
+                </div>
+                <p class="status-subtext">まだ判断しないという選択</p>
+            </section>
 
-        <section class="animate-section">
-            <h2>この講義で作ってみたいもの・探求したいこと</h2>
-            <div class="content">
-                <p>着物の種類や状態、持ち主の思いや来歴などを記録し、価値の理由を整理できる仕組みを作ってみたいです。</p>
-                <p>入力された情報から整理メモや説明文の下書きが生成されるような、小さなツールの実装に関心があります。</p>
-                <p>将来的には、AIやWeb3を組み合わせて、価格だけに依存しない価値の記録と流通のあり方を探求したいと考えています。</p>
-            </div>
-        </section>
+            <!-- Section 5: 選択肢 -->
+            <section class="card section-options">
+                <h2 class="card-title">選択肢</h2>
+                <div class="options-grid">
+                    <div class="option-item">売る</div>
+                    <div class="option-item">残す</div>
+                    <div class="option-item">保管</div>
+                    <div class="option-item">展示・寄付</div>
+                </div>
+            </section>
 
-        <footer class="footer animate-section">
-            <p>&copy; 2026 Portfolio. Quiet &amp; Elegant Design.</p>
+            <!-- Section 6: 進行状況 -->
+            <section class="card section-progress">
+                <h2 class="card-title">進行状況</h2>
+                <ul class="progress-list">
+                    <li class="progress-item active">鑑定を検討中</li>
+                    <li class="progress-item active">情報を収集中</li>
+                </ul>
+            </section>
+        </main>
+
+        <!-- Section 7: Philosophy -->
+        <footer class="footer">
+            <div class="philosophy">
+                <p class="philosophy-main">「価値は価格の前にある」</p>
+                <p class="philosophy-sub">判断を急がせない流通のための最小単位</p>
+            </div>
         </footer>
     </div>
 </body>
